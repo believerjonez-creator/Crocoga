@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>snugglemonster</title>
+<style>
+body {
+  text-align:center;
+  margin-top:100px;
+  font-family:Arial;
+  background:black;
+  color:white;
+}
+#message {
+  display:none;
+}
+input {
+  padding:10px;
+}
+button {
+  padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>snugglemonster </h1>
+
+<input id="password" type="password" placeholder="Enter password">
+<button onclick="checkPassword()">Open</button>
+
+<div id="message">
+<h1>I miss you Clara❤️</h1>
+<h2>ndati ndakusuwai read it backwards</h2>
+<p>.</p>
+</div>
+
+<script>
+function checkPassword() {
+  var password = document.getElementById("password").value;
+
+  if (password == "croco") {
+    document.getElementById("message").style.display = "block";
+  } else {
+    alert("Wrong password!");
+  }
+}
+</script>
+
+</body>
+</html>
